@@ -1,0 +1,8 @@
+{
+  "name": "AgentStore & Lab",
+  "description": "App Store 式的 AI Agent 资产商店与积木式组装、实时编译评测调试台",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
